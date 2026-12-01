@@ -84,7 +84,7 @@ class ViolenciaItem {
     ViolenciaItem(
       id: 'moral',
       titulo: 'Violência Moral',
-      icone: Icons.chat_bubble_outline,
+      icone: Icons.chat_bubble,
       definicao:
           'É considerada qualquer conduta que configure calúnia, difamação ou injúria.',
       exemplos: [
@@ -102,7 +102,7 @@ class ViolenciaItem {
     ViolenciaItem(
       id: 'patrimonial',
       titulo: 'Violência Patrimonial',
-      icone: Icons.shopping_bag_outlined,
+      icone: Icons.shopping_bag,
       definicao:
           'Entendida como qualquer conduta que configure retenção, subtração, destruição parcial ou total de seus objetos, instrumentos de trabalho, documentos pessoais, bens, valores e direitos ou recursos econômicos, incluindo os destinados a satisfazer suas necessidades.',
       exemplos: [
@@ -120,7 +120,7 @@ class ViolenciaItem {
     ViolenciaItem(
       id: 'vicaria',
       titulo: 'Violência Vicária',
-      icone: Icons.home_outlined,
+      icone: Icons.home,
       definicao:
           'A violência vicária ocorre quando o agressor pratica violência contra filhos, familiares, dependentes ou outras pessoas próximas com o objetivo de causar sofrimento, punir ou controlar a mulher. Essas formas de violência podem ocorrer de maneira isolada ou combinada e não dependem da existência de agressões ou lesões aparentes para serem reconhecidas.',
       exemplos: [

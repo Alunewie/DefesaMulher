@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:defesa_mulher_app/custom_widgets/custom_scaffold.dart';
-import 'package:defesa_mulher_app/custom_widgets/section_card.dart';
+import 'package:sinal_lilas/custom_widgets/custom_scaffold.dart';
+import 'package:sinal_lilas/custom_widgets/section_card.dart';
 
 class Direito extends StatelessWidget {
   const Direito({super.key});
@@ -9,7 +9,7 @@ class Direito extends StatelessWidget {
   Widget build(BuildContext context) {
     return const CustomScaffold(
       titulo: 'Direitos e Proteção',
-      icone: Icons.shield_outlined,
+      icone: Icons.shield,
       proximaRota: '/tipo_violencia',
       conteudos: [
         SectionCard(

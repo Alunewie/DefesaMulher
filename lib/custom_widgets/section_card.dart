@@ -137,6 +137,7 @@ class SectionCard extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(18, 14, 18, 8),
           child: Text(
             item.conteudo,
+            textAlign: TextAlign.justify,
             style: const TextStyle(
               fontSize: 15,
               height: 1.45,

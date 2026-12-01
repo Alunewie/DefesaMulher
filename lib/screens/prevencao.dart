@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:defesa_mulher_app/custom_widgets/custom_scaffold.dart';
-import 'package:defesa_mulher_app/custom_widgets/section_card.dart';
+import 'package:sinal_lilas/custom_widgets/custom_scaffold.dart';
+import 'package:sinal_lilas/custom_widgets/section_card.dart';
 
 class Prevencao extends StatelessWidget {
   const Prevencao({super.key});
@@ -9,7 +9,7 @@ class Prevencao extends StatelessWidget {
   Widget build(BuildContext context) {
     return const CustomScaffold(
       titulo: 'Prevenção e Orientação',
-      icone: Icons.chat_bubble_outline,
+      icone: Icons.chat_bubble,
       conteudos: [
         SectionCard(
           itens: [

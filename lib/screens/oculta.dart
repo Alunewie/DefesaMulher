@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:defesa_mulher_app/custom_widgets/custom_scaffold.dart';
+import 'package:sinal_lilas/custom_widgets/custom_scaffold.dart';
 
 class TelaOculta extends StatelessWidget {
   const TelaOculta({super.key});

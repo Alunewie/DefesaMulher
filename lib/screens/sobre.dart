@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
-import 'package:defesa_mulher_app/custom_widgets/custom_scaffold.dart';
+import 'package:sinal_lilas/custom_widgets/custom_scaffold.dart';
 
 class Sobre extends StatelessWidget {
   const Sobre({super.key});
@@ -60,11 +60,10 @@ class Sobre extends StatelessWidget {
 
     return CustomScaffold(
       titulo: 'Sobre o aplicativo',
-      icone: Icons.help_outline,
+      icone: Icons.help,
       conteudos: [
         Container(
             width: larguraCard,
-            padding: const EdgeInsets.all(20),
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(24),
             ),
@@ -81,6 +80,7 @@ class Sobre extends StatelessWidget {
                     child:
                     const Text(
                       'O Sinal Lilás - Defesa da Mulher é um aplicativo mobile que oferece conteúdo confiável, acessível e seguro sobre prevenção e enfrentamento da violência contra a mulher, direitos garantidos por lei e canais oficiais de proteção e emergência.',
+                      textAlign: TextAlign.justify,
                       style: TextStyle(
                         fontSize: 16,
                         height: 1.45,
@@ -88,7 +88,7 @@ class Sobre extends StatelessWidget {
                       ),
                     ),
                   ),
-                  const SizedBox(height: 24),
+                  const SizedBox(height: 12),
                   _buildBotaoOpcao(
                     context: context,
                     largura: larguraCard,
@@ -108,7 +108,7 @@ class Sobre extends StatelessWidget {
                   _buildBotaoOpcao(
                     context: context,
                     largura: larguraCard,
-                    icone: Icons.people_alt_outlined,
+                    icone: Icons.people_alt,
                     rotulo: 'Créditos',
                     onTap: () => _mostrarCreditos(context),
                   ),
@@ -149,7 +149,7 @@ class Sobre extends StatelessWidget {
   }) {
     return SizedBox(
       width: largura,
-      height: 60,
+      height: 50,
       child: ElevatedButton(
         onPressed: onTap,
         style: ElevatedButton.styleFrom(
@@ -334,7 +334,7 @@ class Sobre extends StatelessWidget {
             'Integrantes:',
             style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14),
           ),
-          const Text(''' Vinicius Lima Santos \n -Ciência da Computação \n Bianca Vitória Pinheiro da Silva \n -Design''',
+          const Text(''' Vinicius Lima Santos \n • Ciência da Computação \n Bianca Vitória Pinheiro da Silva \n • Design''',
             style: TextStyle(fontSize: 14, height: 1.4),
           ),
           const SizedBox(height: 5),

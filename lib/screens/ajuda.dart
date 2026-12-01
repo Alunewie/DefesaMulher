@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:defesa_mulher_app/custom_widgets/custom_scaffold.dart';
-import 'package:defesa_mulher_app/custom_widgets/section_card.dart';
+import 'package:sinal_lilas/custom_widgets/custom_scaffold.dart';
+import 'package:sinal_lilas/custom_widgets/section_card.dart';
 
 class Ajuda extends StatelessWidget {
   const Ajuda({super.key});

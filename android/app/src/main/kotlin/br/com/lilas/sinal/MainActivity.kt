@@ -1,4 +1,4 @@
-package br.com.defesa_mulher_app
+package br.com.lilas.sinal
 
 import io.flutter.embedding.android.FlutterActivity
 

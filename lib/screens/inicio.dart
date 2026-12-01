@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:defesa_mulher_app/custom_widgets/custom_scaffold.dart';
-import 'package:defesa_mulher_app/services/NavigationService.dart';
+import 'package:sinal_lilas/custom_widgets/custom_scaffold.dart';
+import 'package:sinal_lilas/services/NavigationService.dart';
 
 class Inicio extends StatelessWidget {
   const Inicio({super.key});
@@ -58,7 +58,7 @@ class Inicio extends StatelessWidget {
           'ajuda',
         ),
         _gerarBotaoTelaInicial(
-          Icons.shield_outlined,
+          Icons.shield,
           'Direitos e Proteção',
           'direito',
         ),
@@ -68,7 +68,7 @@ class Inicio extends StatelessWidget {
           'tipo_violencia',
         ),
         _gerarBotaoTelaInicial(
-          Icons.chat_bubble_outline,
+          Icons.chat_bubble,
           'Prevenção e Orientação',
           'prevencao',
         ),

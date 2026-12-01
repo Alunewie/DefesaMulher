@@ -66,20 +66,20 @@ class CustomScaffold extends StatelessWidget {
 O Supremo Tribunal Federal (STF) decidiu por unanimidade  que as medidas protetivas de urgência da Lei Maria da Penha (Lei n° 11.340/2006) podem ser aplicadas a qualquer forma de violência contra a mulher baseada no gênero, mesmo quando ocorrer fora do contexto doméstico, familiar ou afetivo.
 
 A decisão foi firmada no julgamento do Tema 1.412 de Repercussão Geral (ARE 1537713).
-              '''),
+              ''', textAlign: TextAlign.justify),
               Text('Principais pontos da decisão:', style: TextStyle(
                 fontWeight: FontWeight.bold
               )),
               Text(
                 '''
-- Abrangência da Proteção: A medida vale para situações de violência de gênero ocorridas em espaços comunitários, profissionais, institucionais, sociais, educacionais, digitais ou políticos (incluindo casos de perseguição, assédio e violência política de gênero).
+• Abrangência da Proteção: A medida vale para situações de violência de gênero ocorridas em espaços comunitários, profissionais, institucionais, sociais, educacionais, digitais ou políticos (incluindo casos de perseguição, assédio e violência política de gênero).
 
-- Vínculo com o agressor: Não é mais obrigatório exisitr relação íntima de afeto, coabitação ou parentesco entre a vítima e o agressor. O que define a aplicação é a condição feminina e a motivação de gênero.
+• Vínculo com o agressor: Não é mais obrigatório exisitr relação íntima de afeto, coabitação ou parentesco entre a vítima e o agressor. O que define a aplicação é a condição feminina e a motivação de gênero.
 
-- Juízo incompetente: Se um pedido de medida protetiva for apresentado a um juiz que não seja o competente para o caso, o magistrado deve analisar o pedido de urgência imediatamente (se houver risco à ofendida) e, depois, encaminhar os autos ao juízo especializado (como a Vara de Violência contra a Mulher) para ratificação.
+• Juízo incompetente: Se um pedido de medida protetiva for apresentado a um juiz que não seja o competente para o caso, o magistrado deve analisar o pedido de urgência imediatamente (se houver risco à ofendida) e, depois, encaminhar os autos ao juízo especializado (como a Vara de Violência contra a Mulher) para ratificação.
 
-- Concessão por policiais: Permanece válida a possibilidade de concessão de medidas protetivas por delegados de polícia ou agentes policiais em situações de urgência e risco iminente. 
-                '''
+• Concessão por policiais: Permanece válida a possibilidade de concessão de medidas protetivas por delegados de polícia ou agentes policiais em situações de urgência e risco iminente. 
+                ''', textAlign: TextAlign.justify
 
               )
             ],
@@ -143,7 +143,7 @@ A decisão foi firmada no julgamento do Tema 1.412 de Repercussão Geral (ARE 15
                               : _aoClicarSair(context),
                         )
                       : IconButton(
-                          icon: const Icon(Icons.notifications_none,
+                          icon: const Icon(Icons.notifications,
                               color: Colors.white, size: 28),
                           onPressed: () => _abrirNoticias(context),
                         ),
@@ -248,12 +248,11 @@ A decisão foi firmada no julgamento do Tema 1.412 de Repercussão Geral (ARE 15
                         },
                         backgroundColor: const Color.fromRGBO(80, 55, 105, 1),
                         child: const Icon(
-                          Icons.help_outline_sharp,
+                          Icons.help_outline,
                           size: 27,
                           color: Colors.white,
                         ),
                       ),
-                      const SizedBox(height: 6),
                       const Text(
                         'Sobre o aplicativo',
                         style: TextStyle(

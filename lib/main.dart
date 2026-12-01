@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
-import 'package:defesa_mulher_app/screens/ajuda.dart';
-import 'package:defesa_mulher_app/screens/direito.dart';
-import 'package:defesa_mulher_app/screens/inicio.dart';
-import 'package:defesa_mulher_app/screens/oculta.dart';
-import 'package:defesa_mulher_app/screens/prevencao.dart';
-import 'package:defesa_mulher_app/screens/sobre.dart';
-import 'package:defesa_mulher_app/screens/tipo_violencia.dart';
-import 'package:defesa_mulher_app/services/NavigationService.dart';
+import 'package:sinal_lilas/screens/ajuda.dart';
+import 'package:sinal_lilas/screens/direito.dart';
+import 'package:sinal_lilas/screens/inicio.dart';
+import 'package:sinal_lilas/screens/oculta.dart';
+import 'package:sinal_lilas/screens/prevencao.dart';
+import 'package:sinal_lilas/screens/sobre.dart';
+import 'package:sinal_lilas/screens/tipo_violencia.dart';
+import 'package:sinal_lilas/services/NavigationService.dart';
 
 void main() {
   runApp(const DefesaMulherApp());

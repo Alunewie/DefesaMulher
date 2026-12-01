@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
-import 'package:defesa_mulher_app/custom_widgets/custom_scaffold.dart';
-import 'package:defesa_mulher_app/models/violencia_item.dart';
+import 'package:sinal_lilas/custom_widgets/custom_scaffold.dart';
+import 'package:sinal_lilas/models/violencia_item.dart';
 
 import '../custom_widgets/section_card.dart';
 
